@@ -19,6 +19,10 @@ In order to use interface with the temperature sensor, two libraries will need t
 Enter “dht” in the search field and look through the list for “DHT sensor library by Adafruit.” Click the “Install” button, or “Update” from an earlier version. you will also need to install the Adafruit_Sensor library, which is also available in the Arduino Library Manager.
 
 ## ThingSpeak
+Sign up for ThingSpeak.  
+Before we wire up everything and program it, we’ll need a platform to send data to and visualize it. Thankfully there is a low-cost solution – ThingSpeak.  
+Link: [Click me!](https://thingspeak.com/ )  
+
 This library is required for the board to communicate with and send data to ThingSpeak. To install the library, download the .zip file from: [Click me!](https://github.com/mathworks/thingspeak-arduino).  
 Once that’s complete, upload the library in the IDE through this path:  
 ```Sketch --> Include Library --> Add .ZIP library```  
