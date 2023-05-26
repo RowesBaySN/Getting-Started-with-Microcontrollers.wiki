@@ -17,6 +17,6 @@ Sketch → Include Library→ Manage Libraries…
 Enter “dht” in the search field and look through the list for “DHT sensor library by Adafruit.” Click the “Install” button, or “Update” from an earlier version. you will also need to install the Adafruit_Sensor library, which is also available in the Arduino Library Manager.
 
 # ThingSpeak
-This library is required for the board to communicate with and send data to ThingSpeak. To install the library, download the .zip file from: [Click me!](https://github.com/mathworks/thingspeak-arduino). Once that’s complete, upload the library in the IDE through this path:
-_Sketch --> Include Library --> Add .ZIP library _
+This library is required for the board to communicate with and send data to ThingSpeak. To install the library, download the .zip file from: [Click me!](https://github.com/mathworks/thingspeak-arduino). Once that’s complete, upload the library in the IDE through this path:  
+```Sketch --> Include Library --> Add .ZIP library```  
 After that has been uploaded launch the Library Manager to ensure everything has been installed correctly. 
