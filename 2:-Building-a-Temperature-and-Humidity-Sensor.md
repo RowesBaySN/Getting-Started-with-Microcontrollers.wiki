@@ -1,9 +1,9 @@
 ## Materials Required:  
-•	1 x Arduino Uno  
-•	1 x DHT11 Temperature Sensor  
-•	1 x Solderless Breadboard  
-•	3 x Jumper/Dupont Cables - (Red, Black, Blue, White) colours are optional.  
-•	1 x Micro USB Cable  
+•	1 x Duinotech Wi-Fi Mini ESP8266 Main Board ----------------- (Can be sourced from Jaycar Electronics)  
+•	1 x DHT11 Temperature Sensor -------------------------------- (Can be sourced from Jaycar Electronics / Core Electronics)  
+•	1 x Solderless Breadboard ----------------------------------- (Can be sourced from Jaycar Electronics / Core Electronics)  
+•	4 x Jumper/Dupont Cables ------------------------------------ (Can be sourced from Jaycar Electronics / Core Electronics)  
+•	1 x Micro USB Cable ----------------------------------------- (Can be sourced from Jaycar Electronics / Core Electronics)  
   
   
 ```Why do we want to monitor temperature?``` To:  
