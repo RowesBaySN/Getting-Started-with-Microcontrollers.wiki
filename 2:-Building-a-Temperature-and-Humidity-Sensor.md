@@ -33,3 +33,12 @@ Connect a cable from the D0 pin to RST pin on the WeMos board for the deep sleep
   
 ## Uploading Code  
 The code can be found [here!](https://github.com/RowesBaySN/D1Mini-DHT22-Thingspeak)  
+Once you have navigated to the GitHub Repository, select the ```<> Code``` button and then ```Download ZIP```  
+Once the file has downloaded, unzip it and open the .ino file.  
+The Arduino IDE should automatically open displaying the code.  
+  
+Connect your WeMos board to the Laptop/PC with a Micro-USB Cable  
+You will need to select the board and tell the software which port the board is using.  
+To do this navigate to Tools → Board: *It should be named LOLIN(WEMOS)D1 Mini, if not find a board with a similar name*  
+To select the port navigate to Tools → Port *select the COM value that shows up*  
+
