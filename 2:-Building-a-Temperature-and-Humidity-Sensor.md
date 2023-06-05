@@ -1,9 +1,9 @@
 ## Materials Required:  
-•	1 x Duinotech Wi-Fi Mini ESP8266 Main Board ----------------- (Can be sourced from Jaycar Electronics)  
-•	1 x DHT11 Temperature Sensor -------------------------------- (Can be sourced from Jaycar Electronics / Core Electronics)  
-•	1 x Solderless Breadboard ----------------------------------- (Can be sourced from Jaycar Electronics / Core Electronics)  
-•	4 x Jumper/Dupont Cables ------------------------------------ (Can be sourced from Jaycar Electronics / Core Electronics)  
-•	1 x Micro USB Cable ----------------------------------------- (Can be sourced from Jaycar Electronics / Core Electronics)  
+•	1 x Duinotech Wi-Fi Mini ESP8266 Main Board ----------------- (Can be sourced from ```Jaycar Electronics```)  
+•	1 x DHT11 Temperature Sensor -------------------------------- (Can be sourced from ```Jaycar Electronics / Core Electronics```)  
+•	1 x Solderless Breadboard ----------------------------------- (Can be sourced from ```Jaycar Electronics / Core Electronics```)  
+•	4 x Jumper/Dupont Cables ------------------------------------ (Can be sourced from ```Jaycar Electronics / Core Electronics```)  
+•	1 x Micro USB Cable ----------------------------------------- (Can be sourced from ```Jaycar Electronics / Core Electronics```)  
   
   
 ```Why do we want to monitor temperature?``` To:  
@@ -32,4 +32,4 @@ Connect a cable from the D0 pin to RST pin on the WeMos board for the deep sleep
   
   
 ## Uploading Code  
-The code can be found 
+The code can be found [here!](https://github.com/RowesBaySN/D1Mini-DHT22-Thingspeak)  
