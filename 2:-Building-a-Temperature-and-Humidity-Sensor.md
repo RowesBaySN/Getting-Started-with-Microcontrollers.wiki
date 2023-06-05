@@ -22,6 +22,8 @@ You’ll need to make a copy/note of your Channel Number and Write API Key. To d
   
   
 ## Wiring  
+![Picture2](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/936a7e41-6ce5-4da9-9433-487b7b31503d)
+![Picture1](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/1b94ab4e-8947-4c7d-81c2-f47b60e4768c)
 
 Connect the first pin of the Sensor to the D3 pin on the WeMos board,  
 Connect the middle pin of the Sensor to the 5V port on the WeMos board,  
