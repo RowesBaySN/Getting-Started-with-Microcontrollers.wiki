@@ -39,6 +39,16 @@ The Arduino IDE should automatically open displaying the code.
   
 Connect your WeMos board to the Laptop/PC with a Micro-USB Cable  
 You will need to select the board and tell the software which port the board is using.  
-To do this navigate to Tools → Board: *It should be named LOLIN(WEMOS)D1 Mini, if not find a board with a similar name*  
-To select the port navigate to Tools → Port *select the COM value that shows up*  
-
+To do this navigate to ```Tools --> Board --> *LOLIN(WEMOS)D1 Mini``` *It should be named LOLIN(WEMOS)D1 Mini, if not find a board with a similar name  
+To select the port navigate to ```Tools --> Port --> *Select the COM value that shows up```  
+  
+  
+Parameters you need to change:  
+Digital Pin: Change the D value in line 13 to the appropriate Digital Pin (e.g. D3)  
+SSID: Put your Wi-FI connections name inside the “” on line 19  
+Password: Put your Wi-Fi connections password inside the “” on line 20  
+Channel Number: Enter your ThingSpeak channels number before the ; on line 25  
+API Key: Put your ThingSpeak Write API Key in the “” on line 26  
+  
+  
+Once all of that has been completed click the ```upload``` button and wait for it to finish, your data should now be transmitting to ThingSpeak.  
