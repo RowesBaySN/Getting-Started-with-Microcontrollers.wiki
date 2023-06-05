@@ -29,4 +29,7 @@ Connect the first pin of the Sensor to the D3 pin on the WeMos board,
 Connect the middle pin of the Sensor to the 5V port on the WeMos board,  
 Connect the third pin on the Sensor to the GND pin on the WeMos board.  
 Connect a cable from the D0 pin to RST pin on the WeMos board for the deep sleep function.  
-
+  
+  
+## Uploading Code  
+The code can be found 
