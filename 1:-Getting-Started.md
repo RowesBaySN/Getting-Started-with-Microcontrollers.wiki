@@ -4,13 +4,16 @@
 The software can be found here: [Click me!](https://www.arduino.cc/en/Main/Software)
 
 ## Installing the appropriate libraries/boards in the Arduino IDE
-WeMos D1 Board  
+WeMos D1 Mini Board  
 Link: http://arduino.esp8266.com/stable/package_esp8266com_index.json  
 In order to install this board you need to follow this pathway in the Arduino IDE:  
 File → Preferences → Additional Board Managers URLs - insert the link above into the textbox and click ‘OK’  
 Once you have done that, you’ll need to open up the Board Manager, so that it will update your board library. To do this follow the pathway in the  Arduino IDE  
 Tools → Board: → Boards Manager.  
 Allow this to install all necessary boards and you should now be able to utilise the suite of WeMos boards.  
+You'll have to install the driver for your usb port [here.](https://www.wemos.cc/en/latest/ch340_driver.html)  
+Plug in your WeMos D1 Mini and unzip the file downloaded, then navigate into the folder and run "SETUP".  
+After this, select "INSTALL".
 
 
 ## DHT11 Libraries  
