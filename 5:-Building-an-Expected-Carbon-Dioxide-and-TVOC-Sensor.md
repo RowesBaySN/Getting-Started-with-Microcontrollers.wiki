@@ -53,10 +53,8 @@ You will need to select the board and tell the software which port the board is 
 To do this navigate to ```Tools --> Board --> *LOLIN(WEMOS)D1 Mini``` *It should be named LOLIN(WEMOS)D1 Mini, if not find a board with a similar name  
 To select the port navigate to ```Tools --> Port --> *Select the COM value that shows up```  
   
-Once all of that has been completed click the upload button and wait for it to finish, then open the serial monitor (it’s a tiny magnifying glass in the top-right) and see the values flowing through. Get a glass of water ready for the next part.  
+Once all of that has been completed click the upload button and wait for it to finish, then open the serial monitor (it’s a tiny magnifying glass in the top-right) and see the values flowing through.  
   
-Write down the reading when the sensor prongs are dry. Then submerse your sensor probe around halfway into the glass of water and wait for the readings to stabilize before noting down the value when wet.  
-```Do not completely submerse the sensor in the water as it can damage the components.```  
   
 <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/2cbf69d1-925c-403b-8afd-dfaca9f0479d" width="210"/> 
  <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/7143363b-e078-4d31-882a-f955d3004bf2" width="210"/> 
