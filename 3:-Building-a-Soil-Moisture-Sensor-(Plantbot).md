@@ -49,10 +49,10 @@ Once all of that has been completed click the upload button and wait for it to f
 Write down the reading when the sensor prongs are dry. Then submerse your sensor probe around halfway into the glass of water and wait for the readings to stabilize before noting down the value when wet.  
 ```Do not completely submerse the sensor in the water as it can damage the components.```  
   
-<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/2cbf69d1-925c-403b-8afd-dfaca9f0479d" width="240"/> 
- <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/7143363b-e078-4d31-882a-f955d3004bf2" width="240"/> 
-<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/addda55f-ee72-473b-93a3-0702858f2b27" width="240"/> 
- <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/1f90bef9-81ac-445b-808a-51ed92148d22" width="240"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/2cbf69d1-925c-403b-8afd-dfaca9f0479d" width="210"/> 
+ <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/7143363b-e078-4d31-882a-f955d3004bf2" width="210"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/addda55f-ee72-473b-93a3-0702858f2b27" width="210"/> 
+ <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/1f90bef9-81ac-445b-808a-51ed92148d22" width="210"/> 
   
   
 ## Uploading ThingSpeak Code  
