@@ -18,7 +18,7 @@ You can feel how your plants / soils feel, and
 Navigate to the ThingSpeak website and sign-in.  
 When signed in, click on the ```New Channel``` button.
 Fill in the Name field with a channel name, then add a Description if you'd like.  
-Set Field 1 to ‘Soil Moisture Percentage (%).  
+Set Field 1 to 'Soil Moisture Percentage (%)'.  
 You’ll need to make a copy/note of your Channel Number and Write API Key. To do this, navigate to the ```API Keys``` tab, and note the ```Write API Key```.  
   
   
