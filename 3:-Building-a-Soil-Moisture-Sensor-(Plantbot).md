@@ -29,7 +29,7 @@ Connect 3 Jumper Cables to the Soil Moisture Sensor.
 Connect the jumper cable connected to the blue cable of the sensor to A0 on the WiFi Mini,  
 Connect the jumper cable connected to the red cable of the sensor to 5V on the WiFi Mini,  
 Connect the jumper cable connected to the black cable of the sensor to GND on the WiFi Mini,  
-Connect a cable from the D0 pin to RST pin on the WeMos board for the deep sleep function.  
+Connect a cable from the D0 pin to RST pin on the WiFi Mini board for the deep sleep function.  
 ```When uploading code disconnect the jumper cable to the RST pin!```  
   
   
