@@ -36,8 +36,14 @@ Connect a cable from the D0 pin to RST pin on the WiFi Mini board for the deep s
 ```When uploading code disconnect the jumper cable to the RST pin!```  
   
   
-## Calibration of the Soil Moisture Sensor  
-The code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/Soil_Moisture_Calibration/Soil_Moisture_Calibration.ino)  
+## Installing the SGP-30 Library  
+In order to use the SGP-30 sensor, the library for it must be installed through the library manager, which can be accessed by going to:  
+```Sketch --> Include Library --> Manage Libraries…```  
+Enter “SGP30” in the search field and look through the list for “Adafruit SGP30 Sensor”. Click the “Install” button, or “Update” from an earlier version.   you will also need to install the Adafruit_Sensor library, which is also available in the Arduino Library Manager, if you haven't already.  
+  
+  
+## Base code for SGP-30  
+The code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/SGP-30_Base/SGP-30_Base.ino)  
 Once you have navigated to the GitHub link, select the ```Download``` button, to the right of ```RAW```.  
 Once the file has downloaded, open the .ino file.  
 The Arduino IDE should automatically open displaying the code.  
