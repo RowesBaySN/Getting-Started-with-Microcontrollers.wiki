@@ -53,13 +53,10 @@ You will need to select the board and tell the software which port the board is 
 To do this navigate to ```Tools --> Board --> *LOLIN(WEMOS)D1 Mini``` *It should be named LOLIN(WEMOS)D1 Mini, if not find a board with a similar name  
 To select the port navigate to ```Tools --> Port --> *Select the COM value that shows up```  
   
-Once all of that has been completed click the upload button and wait for it to finish, then open the serial monitor (it’s a tiny magnifying glass in the top-right) and see the values flowing through.  
+Once all of that has been completed click the upload button and wait for it to finish, then open the serial monitor (it’s a tiny magnifying glass in the top-right) and see the values flowing through. (Note that the sensor takes around 24 hours to calibrate, see [here.](https://esphome.io/components/sensor/sgp30.html))  
   
   
-<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/2cbf69d1-925c-403b-8afd-dfaca9f0479d" width="210"/> 
- <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/7143363b-e078-4d31-882a-f955d3004bf2" width="210"/> 
-<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/addda55f-ee72-473b-93a3-0702858f2b27" width="210"/> 
- <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/1f90bef9-81ac-445b-808a-51ed92148d22" width="210"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/80ad613c-3750-4583-bb8a-1f0502254f38"/>  
   
   
 ## Uploading ThingSpeak Code  
