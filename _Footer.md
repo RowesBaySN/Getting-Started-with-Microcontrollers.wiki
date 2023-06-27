@@ -1,3 +1,3 @@
-Any issues?  
+Any issues? There are number of resources online, or you can email:  
 
-```Email me at tristan.fivaz@townsville.qld.gov.au```
+```tristan.fivaz@townsville.qld.gov.au```
