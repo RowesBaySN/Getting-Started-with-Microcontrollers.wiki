@@ -56,23 +56,24 @@ Write down the reading when the sensor prongs are dry. Then submerse your sensor
   
   
 ## Uploading ThingSpeak Code  
-The code can be found [here!](https://github.com/RowesBaySN/D1Mini-DHT22-Thingspeak)  
-Once you have navigated to the GitHub Repository, select the ```<> Code``` button and then ```Download ZIP```  
-Once the file has downloaded, unzip it and open the .ino file.  
+The ThingSpeak code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/Soil_Moisture_ThingSpeak/Soil_Moisture_ThingSpeak.ino)  
+Once you have navigated to the GitHub link, select the ```Download``` button, to the right of ```RAW```.  
+Once the file has downloaded, open the .ino file.  
 The Arduino IDE should automatically open displaying the code.  
   
 Connect your WeMos board to the Laptop/PC with a Micro-USB Cable  
 You will need to select the board and tell the software which port the board is using.  
 To do this navigate to ```Tools --> Board --> *LOLIN(WEMOS)D1 Mini``` *It should be named LOLIN(WEMOS)D1 Mini, if not find a board with a similar name  
 To select the port navigate to ```Tools --> Port --> *Select the COM value that shows up```  
-  
-  
+
 Parameters you need to change:  
-Digital Pin: Change the D value in line 13 to the appropriate Digital Pin (e.g. D3)  
-SSID: Put your Wi-FI connections name inside the “” on line 19  
-Password: Put your Wi-Fi connections password inside the “” on line 20  
-Channel Number: Enter your ThingSpeak channels number before the ; on line 25  
-API Key: Put your ThingSpeak Write API Key in the “” on line 26  
-  
+1.	Change the DRY value on line 19 to your written dry value  
+2.	Change the WET value on line 20 to your written wet value  
+3.	SSID: Put your Wi-FI connections name inside the “” on line 23  
+4.	Password: Put your Wi-Fi connections password inside the “” on line 24  
+5.	Enter your ThingSpeak channels number before the ; on line 29  
+6.	Put your ThingSpeak Write API Key in the “” on line 30  
   
 Once all of that has been completed click the ```upload``` button and wait for it to finish, your data should now be transmitting to ThingSpeak.  
+  
+If you would like your data to be accessible by others, ensure that your ThingSpeak channel is set to Public, which can be done by going to the Sharing tab and setting it to ‘Share channel with everyone’.   
