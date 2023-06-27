@@ -26,9 +26,9 @@ You’ll need to make a copy/note of your Channel Number and Write API Key. To d
 Connect 3 Jumper Cables to the Soil Moisture Sensor.  
 <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/c41805e9-9b5c-45d4-8bfb-316dbf0ba829" width="400"/>
 
-Connect the first pin of the Sensor to the D3 pin on the WeMos board,  
-Connect the middle pin of the Sensor to the 5V port on the WeMos board,  
-Connect the third pin on the Sensor to the GND pin on the WeMos board.  
+Connect the jumper cable connected to the blue cable of the sensor to A0 on the WiFi Mini,  
+Connect the jumper cable connected to the red cable of the sensor to 5V on the WiFi Mini,  
+Connect the jumper cable connected to the black cable of the sensor to GND on the WiFi Mini,  
 Connect a cable from the D0 pin to RST pin on the WeMos board for the deep sleep function.  
   
   
