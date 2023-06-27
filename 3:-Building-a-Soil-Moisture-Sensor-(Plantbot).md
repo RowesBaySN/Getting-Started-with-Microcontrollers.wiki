@@ -76,4 +76,6 @@ Parameters you need to change:
   
 Once all of that has been completed click the ```upload``` button and wait for it to finish, your data should now be transmitting to ThingSpeak.  
   
+Insert the probe into a plant or soil of your choice to start recording and visualising data! (Note that it is not a waterproof design as of this instance so keep the other components away from moisture.)  
+  
 If you would like your data to be accessible by others, ensure that your ThingSpeak channel is set to Public, which can be done by going to the Sharing tab and setting it to ‘Share channel with everyone’.   
