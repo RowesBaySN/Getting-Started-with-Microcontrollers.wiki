@@ -38,7 +38,7 @@ Connect a cable from the D0 pin to RST pin on the WeMos board for the deep sleep
   
   
 ## Base code for Light Sensor  
-The code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/SGP-30_Base/SGP-30_Base.ino)  
+The code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/Light_Sensor_Base/Light_Sensor_Base.ino)  
 Once you have navigated to the GitHub link, select the ```Download``` button, to the right of ```RAW```.  
 Once the file has downloaded, open the .ino file.  
 The Arduino IDE should automatically open displaying the code.  
