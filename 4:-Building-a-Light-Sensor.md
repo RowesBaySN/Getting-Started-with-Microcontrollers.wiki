@@ -63,7 +63,7 @@ The voltage_to_lux function converts the sensor voltage to lux using a linear ca
   
   
 ## Uploading ThingSpeak Code  
-The ThingSpeak code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/SGP-30_ThingSpeak/SGP-30_ThingSpeak.ino)  
+The ThingSpeak code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/Light_Sensor_ThingSpeak/Light_Sensor_ThingSpeak.ino)  
 Once you have navigated to the GitHub link, select the ```Download``` button, to the right of ```RAW```.  
 Once the file has downloaded, open the .ino file.  
 The Arduino IDE should automatically open displaying the code.  
@@ -74,12 +74,15 @@ To do this navigate to ```Tools --> Board --> *LOLIN(WEMOS)D1 Mini``` *It should
 To select the port navigate to ```Tools --> Port --> *Select the COM value that shows up```  
 
 Parameters you need to change:  
-1.	SSID: Put your Wi-FI connections name inside the “” on line 22  
-2.	Password: Put your Wi-Fi connections password inside the “” on line 23  
-3.	Enter your ThingSpeak channels number before the ; on line 28  
-4.	Put your ThingSpeak Write API Key in the “” on line 29  
-4.	Put your SGP-30 baseline in the () on line 65  
-  
+1.	Enter your previous calibration value for voltage_min before the ; on line 22  
+2.	Enter your previous calibration value for voltage_max before the ; on line 23  
+3.	Enter your previous calibration value for lux_min before the ; on line 25  
+4.	Enter your previous calibration value for lux_max before the ; on line 26  
+5.	SSID: Put your Wi-FI connections name inside the “” on line 37  
+6.	Password: Put your Wi-Fi connections password inside the “” on line 38  
+7.	Enter your ThingSpeak channels number before the ; on line 43  
+8.	Put your ThingSpeak Write API Key in the “” on line 44  
+    
 Once all of that has been completed click the ```upload``` button and wait for it to finish, your data should now be transmitting to ThingSpeak.  
   
 If you would like your data to be accessible by others, ensure that your ThingSpeak channel is set to Public, which can be done by going to the Sharing tab and setting it to ‘Share channel with everyone’.   
