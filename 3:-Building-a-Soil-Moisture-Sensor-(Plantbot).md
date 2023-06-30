@@ -14,6 +14,12 @@ You can feel how your plants / soils feel, and
 • monitor sediment and erosion  
   
   
+## Review  
+A soil moisture sensor is practically a big resistor. The more conductive fluid (water) that is applied across the connection (between the arrows) creates less resistance, allowing for more voltage to flow through to the microcontroller (WiFi Mini), which can be manipulated to depict the conditions as more moist!  
+  
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/eca86046-f92c-4826-b878-8133bd91d659" width="600"/>  
+  
+  
 ## ThingSpeak
 Navigate to the ThingSpeak website and sign-in.  
 When signed in, click on the ```New Channel``` button.
