@@ -1,1 +1,85 @@
-Check Check
+## Materials Required:  
+•	1 x Duinotech Wi-Fi Mini ESP8266 Main Board ----------------- (Can be sourced from ```Jaycar Electronics```)  
+•	1 x Ambient Light Sensor ------------------------------------ (Can be sourced from ```Jaycar Electronics / Core Electronics```)  
+•	1 x Solderless Breadboard ----------------------------------- (Can be sourced from ```Jaycar Electronics / Core Electronics```)  
+•	4 x Jumper/Dupont Cables ------------------------------------ (Can be sourced from ```Jaycar Electronics / Core Electronics```)  
+•	1 x Micro USB Cable ----------------------------------------- (Can be sourced from ```Jaycar Electronics / Core Electronics```)  
+  
+  
+```Why do we want Ambient Light sensors?``` So:  
+  
+You can feel how our ecosystems feel, and  
+•	Feel how your plants feel  
+•	Feel how our animals feel  
+•	Understand the flows and relationships of environments leading to light pollution  
+•	Identify strategies to help our natural wildlife live healthier  
+  
+  
+## ThingSpeak
+Navigate to the ThingSpeak website and sign-in.  
+When signed in, click on the ```New Channel``` button.
+Fill in the Name field with a channel name, then add a Description if you'd like.  
+Set Field 1 to 'Light (LUX)'.  
+You’ll need to make a copy/note of your Channel Number and Write API Key. To do this, navigate to the ```API Keys``` tab, and note the ```Write API Key```.  
+  
+  
+## Wiring  
+Connect 3 Jumper Cables into the light sensor pins.  
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/95067a02-a782-4e47-8bf2-e63a24e53a25" width="240"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/d4f90e15-91cf-4d59-a8d9-8fe41fb2e559" width="240"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/e87ed4e3-7622-4415-9fe0-f503d0a4ce9c" width="240"/> 
+  
+  
+Connect the jumper cable in line with the black wire on the Light Sensor to GND on the WiFi Mini,  
+Connect the jumper cable in line with the red wire on the Light Sensor to 3.3V on the WiFi Mini,  
+Connect the jumper cable in line with the blue wire on the Light Sensor to A0 on the WiFi Mini,  
+Connect a cable from the D0 pin to RST pin on the WeMos board for the deep sleep function.  
+```When uploading code disconnect the jumper cable to the RST pin!```  
+  
+  
+## Base code for Light Sensor  
+The code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/SGP-30_Base/SGP-30_Base.ino)  
+Once you have navigated to the GitHub link, select the ```Download``` button, to the right of ```RAW```.  
+Once the file has downloaded, open the .ino file.  
+The Arduino IDE should automatically open displaying the code.  
+  
+Connect your WeMos board to the Laptop/PC with a Micro-USB Cable  
+You will need to select the board and tell the software which port the board is using.  
+To do this navigate to ```Tools --> Board --> *LOLIN(WEMOS)D1 Mini``` *It should be named LOLIN(WEMOS)D1 Mini, if not find a board with a similar name  
+To select the port navigate to ```Tools --> Port --> *Select the COM value that shows up```  
+  
+Once all of that has been completed click the upload button and wait for it to finish, then open the serial monitor (it’s a tiny magnifying glass in the top-right) and see the values flowing through.  
+  
+  
+## Calibration of the Light Sensor  
+With low-cost ambient analog light sensors, each one has a different voltage output than the other. It's important to find this to obtain accurate values. There are a couple ways you can do this, but for now, we will be predicting the average lux indoors to generate a calibration curve. This can be done by searching your average indoor lux in your location, and then modifying the values in the code provided until you get a similar result.  
+  
+Adjust the voltage_min and voltage_max (Line 17 and Line 18) values to match the minimum and maximum voltage range of your sensor. Similarly, set the desired lux_min and lux_max (Line 20 and Line 21) values based on the lux range you expect to measure.  
+  
+The voltage_to_lux function converts the sensor voltage to lux using a linear calibration method. The analogRead function is used to read the analog value from the sensor, and then it is converted to a voltage value by scaling it using 3.3 / 1023.0, assuming the sensor operates at 3.3V.  
+  
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/a07284c8-3e12-4308-8c20-52ccd3498a78"/>  
+(Above, the office space I work in on average operates in the 500-700 lux range)
+  
+  
+## Uploading ThingSpeak Code  
+The ThingSpeak code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/SGP-30_ThingSpeak/SGP-30_ThingSpeak.ino)  
+Once you have navigated to the GitHub link, select the ```Download``` button, to the right of ```RAW```.  
+Once the file has downloaded, open the .ino file.  
+The Arduino IDE should automatically open displaying the code.  
+  
+Connect your WeMos board to the Laptop/PC with a Micro-USB Cable  
+You will need to select the board and tell the software which port the board is using.  
+To do this navigate to ```Tools --> Board --> *LOLIN(WEMOS)D1 Mini``` *It should be named LOLIN(WEMOS)D1 Mini, if not find a board with a similar name  
+To select the port navigate to ```Tools --> Port --> *Select the COM value that shows up```  
+
+Parameters you need to change:  
+1.	SSID: Put your Wi-FI connections name inside the “” on line 22  
+2.	Password: Put your Wi-Fi connections password inside the “” on line 23  
+3.	Enter your ThingSpeak channels number before the ; on line 28  
+4.	Put your ThingSpeak Write API Key in the “” on line 29  
+4.	Put your SGP-30 baseline in the () on line 65  
+  
+Once all of that has been completed click the ```upload``` button and wait for it to finish, your data should now be transmitting to ThingSpeak.  
+  
+If you would like your data to be accessible by others, ensure that your ThingSpeak channel is set to Public, which can be done by going to the Sharing tab and setting it to ‘Share channel with everyone’.   
