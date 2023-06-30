@@ -6,10 +6,10 @@
 •	1 x Micro USB Cable ----------------------------------------- (Can be sourced from ```Jaycar Electronics / Core Electronics```)  
   
   
-```Why do we want C02 and TVOC sensors?``` To:  
+```Why do we want C02 and TVOC sensors?``` So:  
   
-You can feel how your plants / soils feel, and  
-•	Feel how our city feels  
+You can feel how your home feels, and  
+•	Feel how your city feels  
 •	Understand the flows and relationships of data leading to pollution  
 •	Identify strategies to minimise exposure and live healthier  
   
