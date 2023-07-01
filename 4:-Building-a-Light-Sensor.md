@@ -11,7 +11,7 @@
 You can feel how our ecosystems feel, and  
 •	Feel how your plants feel  
 •	Feel how our animals feel  
-•	Understand the flows and relationships of environments leading to light pollution  
+•	Understand the flows and relationships of environments and data leading to light pollution  
 •	Identify strategies to help our natural wildlife live healthier  
   
   
