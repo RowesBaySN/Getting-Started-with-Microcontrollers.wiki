@@ -27,22 +27,28 @@ When signed in, click on the ```New Channel``` button.
 Fill in the Name field with a channel name, then add a Description if you'd like.  
 Set Field 1 to 'Temperature (*C)'.  
 Set Field 2 to 'Humidity (%)'.  
-Set Field 3 to 'Light (LUX)'.  
+Set Field 3 to 'Light (Analog)'.  
 You’ll need to make a copy/note of your Channel Number and Write API Key. To do this, navigate to the ```API Keys``` tab, and note the ```Write API Key```.  
   
   
 ## Wiring  
 Connect 3 Jumper Cables into the light sensor pins.  
-<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/e87ed4e3-7622-4415-9fe0-f503d0a4ce9c" width="240"/> 
-<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/e87ed4e3-7622-4415-9fe0-f503d0a4ce9c" width="240"/> 
-<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/e87ed4e3-7622-4415-9fe0-f503d0a4ce9c" width="240"/> 
+Connect a jumper cable to GND on the WiFi Mini and position it along the Breadboard where it doesn't touch or interfere with any components (Should not be in the same row as 3V3!),  
+Connect a jumper cable to 3V3 on the WiFi Mini and position it along the Breadboard where it doesn't touch or interfere with any components (Should not be in the same row as GND!),  
   
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/e87ed4e3-7622-4415-9fe0-f503d0a4ce9c" width="240"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/e330dcbd-2ee9-4f84-ba8e-e86d420c0554" width="240"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/53f66e28-e0bf-412c-986d-d1dc574d9f52" width="240"/> 
   
-Connect a jumper cable to GND on the WiFi Mini and position it along the Breadboard where it doesn't touch or interfere with an,  
    
-Connect the jumper cable in line with the black wire on the Light Sensor to GND on the WiFi Mini,  
-Connect the jumper cable in line with the red wire on the Light Sensor to 3.3V on the WiFi Mini,  
+Connect the jumper cable in line with the black wire on the Light Sensor to the GND row on the Breadboard,  
+Connect the jumper cable in line with the red wire on the Light Sensor to the 3.3V row on the Breadboard,  
 Connect the jumper cable in line with the blue wire on the Light Sensor to A0 on the WiFi Mini,  
+Connect the Temperature and Humidity sensor (DHT-11) to the Breadboard,  
+Connect the jumper cable in line with the S pin on the Temperature and Humidity Sensor to D3 on the WiFi Mini,  
+Connect the jumper cable in line with the middle pin on the Temperature and Humidity Sensor to the 3.3V row on the Breadboard,  
+Connect the jumper cable in line with the last pin on the Temperature and Humidity Sensor to the GND row on the Breadboard,  
+  
 Connect a cable from the D0 pin to RST pin on the WeMos board for the deep sleep function.  
 ```When uploading code disconnect the jumper cable to the RST pin!```  
   
