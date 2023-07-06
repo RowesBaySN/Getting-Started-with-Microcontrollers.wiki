@@ -66,14 +66,14 @@ To do this navigate to ```Tools --> Board --> *LOLIN(WEMOS)D1 Mini``` *It should
 To select the port navigate to ```Tools --> Port --> *Select the COM value that shows up```  
 
 Parameters you need to change:  
-1.	Enter your previous calibration value for voltage_min before the ; on line 22  
-2.	Enter your previous calibration value for voltage_max before the ; on line 23  
-3.	Enter your previous calibration value for lux_min before the ; on line 25  
-4.	Enter your previous calibration value for lux_max before the ; on line 26  
-5.	SSID: Put your Wi-FI connections name inside the “” on line 37  
-6.	Password: Put your Wi-Fi connections password inside the “” on line 38  
-7.	Enter your ThingSpeak channels number before the ; on line 43  
-8.	Put your ThingSpeak Write API Key in the “” on line 44  
+1.	Enter your previous calibration value for voltage_min before the ; on line 26  
+2.	Enter your previous calibration value for voltage_max before the ; on line 27  
+3.	Enter your previous calibration value for lux_min before the ; on line 29  
+4.	Enter your previous calibration value for lux_max before the ; on line 30  
+5.	SSID: Put your Wi-FI connections name inside the “” on line 41  
+6.	Password: Put your Wi-Fi connections password inside the “” on line 42  
+7.	Enter your ThingSpeak channels number before the ; on line 47  
+8.	Put your ThingSpeak Write API Key in the “” on line 48  
     
 Once all of that has been completed click the ```upload``` button and wait for it to finish, your data should now be transmitting to ThingSpeak.  
   
