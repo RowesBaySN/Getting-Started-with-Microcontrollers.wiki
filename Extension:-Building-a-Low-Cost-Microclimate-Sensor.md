@@ -17,7 +17,7 @@ You can:
 •	Feel how our homes feel  
 •	Understand the flows and relationships of environments and data  
 •	Identify strategies to help our natural wildlife live healthier  
-•	Enhance urban planning and design through collecting data across different areas of a city.
+•	Enhance urban planning and design through collecting data across different areas of a city.  
 •	Improve agriculture and farming practices by providing real-time information on environmental conditions.  
   
   
