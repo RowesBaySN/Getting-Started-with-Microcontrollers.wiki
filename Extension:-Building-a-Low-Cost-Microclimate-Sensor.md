@@ -45,17 +45,26 @@ Connect the jumper cable in line with the black wire on the Light Sensor to the 
 Connect the jumper cable in line with the red wire on the Light Sensor to the 3.3V row on the Breadboard,  
 Connect the jumper cable in line with the blue wire on the Light Sensor to A0 on the WiFi Mini,  
   
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/ae089a6c-0493-42ed-bdc2-85ac2eac4de5" width="240"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/c71620aa-d842-4adc-9f4d-2ac3391dda90" width="240"/> 
+  
+   
 Connect the Temperature and Humidity sensor (DHT-11) to the Breadboard,  
 Connect the jumper cable in line with the S pin on the Temperature and Humidity Sensor to D3 on the WiFi Mini,  
 Connect the jumper cable in line with the middle pin on the Temperature and Humidity Sensor to the 3.3V row on the Breadboard,  
 Connect the jumper cable in line with the last pin on the Temperature and Humidity Sensor to the GND row on the Breadboard,  
   
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/7334de63-0096-4f3f-bfc9-cb8d1d5f5789" height="180"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/fc63a1a4-0485-4cde-8774-cd2089142585" width="240"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/0f79f26e-de25-4807-a9c0-11c8bd3bc8fb" width="240"/> 
+  
+   
 Connect a cable from the D0 pin to RST pin on the WeMos board for the deep sleep function.  
 ```When uploading code disconnect the jumper cable to the RST pin!```  
   
   
 ## Uploading ThingSpeak Code  
-The ThingSpeak code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/Light_Sensor_ThingSpeak/Light_Sensor_ThingSpeak.ino)  
+The ThingSpeak code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/Micro_Climate_Sensor_ThingSpeak/Micro_Climate_Sensor_ThingSpeak.ino)  
 Once you have navigated to the GitHub link, select the ```Download``` button, to the right of ```RAW```.  
 Once the file has downloaded, open the .ino file.  
 The Arduino IDE should automatically open displaying the code.  
