@@ -37,9 +37,8 @@ Connect a jumper cable in row with the CL on the BMP180 to D1 on the WiFi Mini,
 Connect a jumper cable in row with the DA on the BMP180 to D2 on the WiFi Mini,  
   
 <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/04fc11ab-21e5-4d95-af2c-307513b52907" height="210"/> 
- <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/2ff47aae-fb90-434b-bf90-e9a68acd4d78" height="210"/> 
 <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/2f5a4dee-c7d5-49ea-9890-e622191aed79" height="210"/> 
- <img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/ef348de7-f4fe-4e36-8f60-90ab3819872f" height="210"/> 
+<img src="https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/assets/42950803/ef348de7-f4fe-4e36-8f60-90ab3819872f" height="210"/> 
     
 Connect a cable from the D0 pin to RST pin on the WiFi Mini board for the deep sleep function.  
 ```When uploading code disconnect the jumper cable to the RST pin!```  
