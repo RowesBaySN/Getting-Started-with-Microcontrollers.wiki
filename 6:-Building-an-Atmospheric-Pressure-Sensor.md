@@ -76,7 +76,7 @@ The BMP180 device uses a communication protocol called I2C. This means we use th
   
   
 ## Uploading ThingSpeak Code  
-The ThingSpeak code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/Soil_Moisture_ThingSpeak/Soil_Moisture_ThingSpeak.ino)  
+The ThingSpeak code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Code/BMP180_ThingSpeak/BMP180_ThingSpeak.ino)  
 Once you have navigated to the GitHub link, select the ```Download``` button, to the right of ```RAW```.  
 Once the file has downloaded, open the .ino file.  
 The Arduino IDE should automatically open displaying the code.  
@@ -87,12 +87,10 @@ To do this navigate to ```Tools --> Board --> *LOLIN(WEMOS)D1 Mini``` *It should
 To select the port navigate to ```Tools --> Port --> *Select the COM value that shows up```  
 
 Parameters you need to change:  
-1.	Change the DRY value on line 19 to your written dry value  
-2.	Change the WET value on line 20 to your written wet value  
-3.	SSID: Put your Wi-FI connections name inside the “” on line 23  
-4.	Password: Put your Wi-Fi connections password inside the “” on line 24  
-5.	Enter your ThingSpeak channels number before the ; on line 29  
-6.	Put your ThingSpeak Write API Key in the “” on line 30  
+1.	SSID: Put your Wi-FI connections name inside the “” on line 25  
+2.	Password: Put your Wi-Fi connections password inside the “” on line 26  
+3.	Enter your ThingSpeak channels number before the ; on line 31  
+4.	Put your ThingSpeak Write API Key in the “” on line 32  
   
 Once all of that has been completed click the ```upload``` button and wait for it to finish, your data should now be transmitting to ThingSpeak.  
   
