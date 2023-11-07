@@ -16,4 +16,6 @@ If you have run through all the steps involved in the [Getting Started page](htt
 
 Once again, please try it yourself to get a better understanding of what everything needs to look like, including the output. For a more in-depth guide revolving around the setup please see [here.](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/wiki/2:-Building-a-Temperature-and-Humidity-Sensor)  
 
+Additionally, the following is for students to evaluate throughout their travels. See [here.](https://github.com/RowesBaySN/Getting-Started-with-Microcontrollers/blob/main/Resources/Checklist.pdf)
+
 Good Luck!  
