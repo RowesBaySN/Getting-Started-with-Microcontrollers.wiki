@@ -36,6 +36,7 @@ The code can be found [here!](https://github.com/RowesBaySN/D1Mini-DHT22-Thingsp
 Once you have navigated to the GitHub Repository, select the ```<> Code``` button and then ```Download ZIP```  
 Once the file has downloaded, unzip it and open the .ino file.  
 The Arduino IDE should automatically open displaying the code.  
+Alternatively, you can just copy and paste the code into your open Arduino IDE.  
   
 Connect your WeMos board to the Laptop/PC with a Micro-USB Cable  
 You will need to select the board and tell the software which port the board is using.  
