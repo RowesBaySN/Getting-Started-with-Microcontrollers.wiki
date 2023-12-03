@@ -46,6 +46,7 @@ The code can be found [here!](https://github.com/RowesBaySN/Getting-Started-with
 Once you have navigated to the GitHub link, select the ```Download``` button, to the right of ```RAW```.  
 Once the file has downloaded, open the .ino file.  
 The Arduino IDE should automatically open displaying the code.  
+Alternatively, you can just copy and paste the code into your open Arduino IDE.  
   
 Connect your WeMos board to the Laptop/PC with a Micro-USB Cable  
 You will need to select the board and tell the software which port the board is using.  
@@ -63,6 +64,7 @@ The ThingSpeak code can be found [here!](https://github.com/RowesBaySN/Getting-S
 Once you have navigated to the GitHub link, select the ```Download``` button, to the right of ```RAW```.  
 Once the file has downloaded, open the .ino file.  
 The Arduino IDE should automatically open displaying the code.  
+Alternatively, you can just copy and paste the code into your open Arduino IDE.  
   
 Connect your WeMos board to the Laptop/PC with a Micro-USB Cable  
 You will need to select the board and tell the software which port the board is using.  
